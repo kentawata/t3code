@@ -1,3 +1,16 @@
+# kentawata の個人フォーク
+
+Web・デスクトップ版のサイドバー下部にある「スレッドカンバン」から、スレッドの状態と件数を一覧できます。カードを選ぶと該当スレッドが開きます。このビルドで取り除いた自動送信の範囲は[利用データと診断](./docs/user/telemetry.md)に記載しています。
+
+このブランチを手元で試すには、Node.js 26.13.1 と pnpm 12.14.0 で次を実行してください。
+
+```sh
+pnpm install --frozen-lockfile
+pnpm run dev
+```
+
+以下はフォーク元の説明です。ダウンロードリンクは公式版を指します。
+
 <p align="center">
   <a href="https://t3.codes">
     <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />
